@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="Ілюстрація: татуювання троянда з кинджалом">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#2b2b3a"/>
+      <stop offset="100%" stop-color="#0d0d14"/>
+    </radialGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff5e62"/>
+      <stop offset="100%" stop-color="#ffb347"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="24" fill="url(#bg)"/>
+  <!-- Стебло і листя -->
+  <path d="M160 250 C150 215 170 190 160 160" fill="none" stroke="#4cc9a0" stroke-width="6" stroke-linecap="round"/>
+  <path d="M158 220 C120 215 110 190 118 176 C140 186 152 200 158 220 Z" fill="#2ea67a"/>
+  <path d="M164 205 C200 200 214 178 206 164 C184 172 170 186 164 205 Z" fill="#2ea67a"/>
+  <!-- Пелюстки троянди -->
+  <circle cx="160" cy="120" r="52" fill="none" stroke="url(#ink)" stroke-width="7"/>
+  <circle cx="160" cy="120" r="36" fill="none" stroke="url(#ink)" stroke-width="6"/>
+  <circle cx="160" cy="120" r="20" fill="none" stroke="url(#ink)" stroke-width="5"/>
+  <path d="M160 100 C172 104 176 118 170 128 C164 138 150 136 148 124 C146 112 152 102 160 100 Z" fill="url(#ink)" opacity="0.9"/>
+  <!-- Лінії «тату» -->
+  <path d="M108 120 Q130 60 160 68 Q190 60 212 120" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.5"/>
+  <text x="160" y="300" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#e0e0e0">Моя ілюстрація: тату-троянда</text>
+</svg>

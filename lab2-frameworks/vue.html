@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ЛР2 — Vue</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><h1>Vue</h1><p>Прогресивний фреймворк для інтерфейсів</p></header>
+<nav class="menu"><a href="index.html">Головна ЛР2</a><a href="react.html" class="">React</a><a href="angular.html" class="">Angular</a><a href="vue.html" class="active">Vue</a><a href="report.pdf">Звіт</a><a href="../index.html">← Усі лабораторні</a></nav>
+<main>
+<section class="card">
+<h2>Головна</h2>
+<p>Vue — фреймворк, який можна підключати поступово: від одного скрипта до повноцінного SPA. У Composition API стан описується через <code>ref</code> і <code>computed</code>, а спільне сховище — через Pinia.</p>
+<p>У демо-проєкті <code>vue-app/</code> Pinia-сховище <code>stores/content.js</code> тримає поточну сторінку, а шаблони <code>.vue</code> мають розмітку, логіку і стилі в одному файлі.</p>
+</section>
+<section class="card">
+<h2>Переваги і недоліки</h2>
+<div class="cols">
+<div class="pros"><h3>Переваги</h3><ul>
+<li>Низький поріг входу: шаблони схожі на звичайний HTML.</li>
+<li>Однофайлові компоненти (<code>.vue</code>) тримають розмітку, логіку і стилі разом.</li>
+<li>Офіційні бібліотеки (Pinia, Router) гарно інтегруються.</li>
+<li>Невеликий розмір збірки: у моєму проєкті основний файл близько 29 КБ gzip.</li></ul></div>
+<div class="cons"><h3>Недоліки</h3><ul>
+<li>Спільнота менша, ніж у React, тому частина рішень знаходиться важче.</li>
+<li>Великі корпоративні проєкти рідше обирають Vue, тому ринок вакансій менший.</li>
+<li>Два стилі запису (Options API і Composition API) у старих статтях можуть плутати.</li></ul></div>
+</div></section>
+<section class="card">
+<h2>Мої враження</h2>
+<p>Vue найприємніше читати: шаблон, логіка і стилі лежать в одному файлі, і не треба перемикатися між ними. Pinia зрозуміла, бо сховище пишеться як звичайна функція з <code>ref</code>. Найбільше часу забрало правильне розкладання папок, а не сам код.</p>
+</section>
+<section class="card">
+<h2>Приклад коду</h2>
+<pre><code>const currentPage = ref('home')
+const page = computed(() =&gt; PAGES[currentPage.value])</code></pre>
+</section>
+<p><a class="btn" href="react.html">← React</a> <a class="btn" href="angular.html">← Angular</a></p>
+</main>
+<footer><p>Пугач Євгеній Сергійович · ПР-3-1 · Викладач: Віталій Віталійович Поляков</p><p>Контакти: <a href="mailto:zhenia.pugach2019@gmail.com">zhenia.pugach2019@gmail.com</a> · +380 97 637 38 11</p><p>&copy; 2024 ЛР2 · React, Angular, Vue</p></footer>
+</body></html>

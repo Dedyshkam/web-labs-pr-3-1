@@ -1,0 +1,25 @@
+/* Спільні стилі сторінок ЛР2 (React, Angular, Vue) */
+:root { --accent: #2e7d32; --dark: #1b1b1b; --light: #f4f6f8; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: var(--light); color: #222; line-height: 1.6; }
+header { background: linear-gradient(135deg, var(--accent), #1b5e20); color: #fff; padding: 22px 20px; }
+header h1 { margin: 6px 0 4px; font-size: 1.9rem; }
+header p { margin: 0; opacity: .92; }
+nav.menu { display: flex; flex-wrap: wrap; gap: 10px; padding: 14px 20px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.08); position: sticky; top: 0; z-index: 5; }
+nav.menu a { padding: 8px 16px; border-radius: 999px; background: #e8f5e9; color: #1b5e20; text-decoration: none; font-weight: 600; }
+nav.menu a.active, nav.menu a:hover { background: var(--accent); color: #fff; }
+main { max-width: 960px; margin: 0 auto; padding: 20px; }
+.card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); padding: 20px 24px; margin-bottom: 18px; }
+.card h2 { margin-top: 0; color: var(--accent); }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.pros h3 { color: #2e7d32; }
+.cons h3 { color: #c62828; }
+.note { background: #fffde7; border-left: 4px solid #fbc02d; padding: 12px 16px; border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { border: 1px solid #e0e0e0; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #e8f5e9; }
+.btn { display: inline-block; background: var(--accent); color: #fff; padding: 10px 18px; border-radius: 6px; text-decoration: none; margin: 4px 6px 4px 0; }
+.btn:hover { background: #1b5e20; }
+footer { background: var(--dark); color: #fff; text-align: center; padding: 16px; margin-top: 30px; font-size: 14px; }
+footer a { color: #a5d6a7; }
+@media (max-width: 700px) { .cols { grid-template-columns: 1fr; } header h1 { font-size: 1.4rem; } }

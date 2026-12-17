@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР3. Node.js та Express</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; color: #222; line-height: 1.5; }
+        header { background: #2e7d32; color: #fff; padding: 20px; }
+        header a { color: #fff; }
+        main { max-width: 900px; margin: 0 auto; padding: 20px; }
+        .card { background: #fff; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.12); padding: 16px 20px; margin-bottom: 16px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background: #eef2f5; }
+        code, pre { background: #eef2f5; border-radius: 4px; }
+        code { padding: 1px 5px; }
+        pre { padding: 10px; overflow-x: auto; }
+        a { color: #2e7d32; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="../index.html">← Усі лабораторні</a>
+        <h1>ЛР3. Node.js та Express</h1>
+        <p><a href="report.pdf">Звіт з результатами curl</a></p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Запуск сервера</h2>
+<pre>cd lab3-express-server
+npm install
+npm start</pre>
+            <p>Після запуску сервер працює на порту 3000. Перевірте маршрути за посиланнями:</p>
+            <table>
+                <tr><th>Маршрут</th><th>Що повертає</th><th>Перевірка</th></tr>
+                <tr><td>GET /</td><td>HTML-сторінка з вітанням</td><td><a href="http://localhost:3000/">відкрити</a></td></tr>
+                <tr><td>GET /about</td><td>HTML-сторінка «Про нас»</td><td><a href="http://localhost:3000/about">відкрити</a></td></tr>
+                <tr><td>GET /contact</td><td>HTML-форма, яка надсилає JSON</td><td><a href="http://localhost:3000/contact">відкрити</a></td></tr>
+                <tr><td>GET /data</td><td>Масив об'єктів у JSON</td><td><a href="http://localhost:3000/data">відкрити</a></td></tr>
+                <tr><td>POST /submit</td><td>JSON {name, email, message}: 201; 400 — невалідні дані або зламаний JSON; 413 — тіло понад 10 KB</td><td>через curl, див. нижче</td></tr>
+                <tr><td>будь-який інший</td><td>404 — HTML-сторінка; для /api/... та Accept: application/json — JSON</td><td><a href="http://localhost:3000/nothing">відкрити</a></td></tr>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>Тестування POST /submit</h2>
+<pre>bash test-requests.sh</pre>
+            <p>Скрипт виконує всі запити curl і виводить статуси та відповіді.</p>
+        </section>
+    </main>
+</body>
+</html>

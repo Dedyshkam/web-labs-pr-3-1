@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторні роботи з веб-розробки — Пугач Євгеній, ПР-3-1</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; color: #222; }
+        header { background: #2e7d32; color: #fff; padding: 28px 20px; text-align: center; }
+        header h1 { margin: 0 0 8px; font-size: 1.7rem; }
+        header p { margin: 4px 0; opacity: 0.95; }
+        main { max-width: 1000px; margin: 0 auto; padding: 24px 20px 40px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+        .card { background: #fff; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.12); padding: 18px; display: flex; flex-direction: column; }
+        .card h2 { font-size: 1.15rem; margin: 0 0 8px; }
+        .card p { margin: 0 0 12px; line-height: 1.45; flex-grow: 1; }
+        .tag { display: inline-block; font-size: 12px; background: #e8f5e9; color: #1b5e20; padding: 3px 8px; border-radius: 12px; margin-bottom: 10px; align-self: flex-start; }
+        .card .open { align-self: flex-start; background: #2e7d32; color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 4px; }
+        .card .open:hover { background: #1b5e20; }
+        .links { margin-top: 10px; font-size: 14px; }
+        .links a { color: #2e7d32; }
+        footer { text-align: center; color: #666; font-size: 14px; padding: 16px; }
+        @media (max-width: 600px) { header h1 { font-size: 1.3rem; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Лабораторні роботи з веб-розробки</h1>
+        <p>Пугач Євгеній Сергійович · група ПР-3-1</p>
+        <p>Викладач: Віталій Віталійович Поляков</p>
+    </header>
+
+    <main>
+        <div class="grid">
+            <article class="card">
+                <span class="tag">HTML · CSS · JavaScript</span>
+                <h2>ЛР1. Основи веб-сторінки</h2>
+                <p>Сторінка з розміткою, адаптивними стилями і кнопкою, що перемикає колір фону.</p>
+                <a class="open" href="lab1-html-css-js/index.html">Відкрити ЛР1</a>
+                <div class="links"><a href="lab1-html-css-js/report.pdf">Звіт</a></div>
+            </article>
+
+            <article class="card">
+                <span class="tag">React · Angular · Vue</span>
+                <h2>ЛР2. Три фреймворки</h2>
+                <p>Однаковий демо-сайт з навігацією у React, Angular і Vue, із порівнянням підходів.</p>
+                <a class="open" href="lab2-frameworks/index.html">Відкрити ЛР2</a>
+                <div class="links"><a href="lab2-frameworks/report.pdf">Звіт</a></div>
+            </article>
+
+            <article class="card">
+                <span class="tag">Node.js · Express</span>
+                <h2>ЛР3. Сервер на Express</h2>
+                <p>Маршрути GET /, /about, /data, POST /submit з валідацією, 404 і логування morgan.</p>
+                <a class="open" href="lab3-express-server/index.html">Відкрити ЛР3</a>
+                <div class="links"><a href="lab3-express-server/report.pdf">Звіт</a></div>
+            </article>
+
+            <article class="card">
+                <span class="tag">PostgreSQL · MongoDB</span>
+                <h2>ЛР4. SQL та NoSQL</h2>
+                <p>Схеми users/orders з зовнішнім ключем, CRUD, MongoDB з вкладеним масивом orders і порівняння часу.</p>
+                <a class="open" href="lab4-sql-nosql/index.html">Відкрити ЛР4</a>
+                <div class="links"><a href="lab4-sql-nosql/report.pdf">Звіт</a></div>
+            </article>
+
+            <article class="card">
+                <span class="tag">REST · Express · joi</span>
+                <h2>ЛР5. RESTful API</h2>
+                <p>CRUD для /api/users, валідація joi, JSON-відповіді, колекція Postman і тести curl.</p>
+                <a class="open" href="lab5-rest-api/index.html">Відкрити ЛР5</a>
+                <div class="links"><a href="lab5-rest-api/report.pdf">Звіт</a></div>
+            </article>
+        </div>
+    </main>
+
+    <footer>Інструкції запуску кожної роботи — у файлі README.md у цій папці.</footer>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР5. RESTful API</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; color: #222; line-height: 1.5; }
+        header { background: #2e7d32; color: #fff; padding: 20px; }
+        header a { color: #fff; }
+        main { max-width: 900px; margin: 0 auto; padding: 20px; }
+        .card { background: #fff; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.12); padding: 16px 20px; margin-bottom: 16px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background: #eef2f5; }
+        code, pre { background: #eef2f5; border-radius: 4px; }
+        code { padding: 1px 5px; }
+        pre { padding: 10px; overflow-x: auto; }
+        a { color: #2e7d32; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="../index.html">← Усі лабораторні</a>
+        <h1>ЛР5. RESTful API до /api/users</h1>
+        <p><a href="report.pdf">Звіт з результатами тестів</a></p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Запуск</h2>
+<pre>cd lab5-rest-api
+npm install
+npm start</pre>
+            <p>API доступний на порту 3000.
+               <a href="http://localhost:3000/api/users">Відкрити список користувачів</a></p>
+        </section>
+
+        <section class="card">
+            <h2>Ендпоінти</h2>
+            <table>
+                <tr><th>Метод</th><th>Шлях</th><th>Опис</th><th>Статуси</th></tr>
+                <tr><td>GET</td><td>/api/users</td><td>Список користувачів</td><td>200</td></tr>
+                <tr><td>GET</td><td>/api/users/:id</td><td>Один користувач</td><td>200, 400, 404</td></tr>
+                <tr><td>POST</td><td>/api/users</td><td>Створення (name, email, age)</td><td>201, 400</td></tr>
+                <tr><td>PUT</td><td>/api/users/:id</td><td>Повна заміна</td><td>200, 400, 404</td></tr>
+                <tr><td>DELETE</td><td>/api/users/:id</td><td>Видалення</td><td>200, 400, 404</td></tr>
+                <tr><td>POST</td><td>/api/users/:id/avatar</td><td>Завантаження аватара (PNG, JPEG, WEBP до 2 MB, multipart)</td><td>201, 400, 404, 413</td></tr>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>Тестування</h2>
+            <p>Curl: <code>bash tests/curl-tests.sh</code></p>
+            <p>Postman: імпортуйте <code>postman/users-api.postman_collection.json</code> (Import → File).</p>
+        </section>
+    </main>
+</body>
+</html>

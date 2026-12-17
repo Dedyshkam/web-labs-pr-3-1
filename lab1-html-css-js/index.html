@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Євгеній Пугач — тату, фільми та книги</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Євгеній Пугач</h1>
+        <p class="subtitle">Історія тату, фільми, книги і трохи чорнила</p>
+        <nav class="site-nav">
+            <a href="../index.html">← Головна (усі лабораторні)</a> |
+            <a href="report.pdf">Звіт</a>
+        </nav>
+    </header>
+
+    <section class="card">
+        <h2>Про мене</h2>
+        <p>Привіт! Мене звати Євгеній Пугач. Я студент групи ПР-3-1 і вивчаю веб-розробку.</p>
+        <p>Дома я займаюсь спортом, програмуванням і роботою. Татуювання для мене — це окрема історія.
+           Я зробив орла на грудях, повністю прикрасив руки сюжетами з грецької міфології і зараз роблю ескіз на спину.
+           Усі сесії я проходив сам, у тату-салоні <strong>«Ламарч»</strong> (Київ, вул. Володимирська, 89), і завжди працював з одним майстром.</p>
+        <p>Ця сторінка створена в рамках лабораторної роботи №1 з HTML, CSS та JavaScript.</p>
+    </section>
+
+    <section class="card">
+        <h2>Трохи історії</h2>
+        <p>Татуювання старше за письмо. Мумія Етці (близько 3300 року до н. е.) має 61 татуювання.
+           Слово «tattoo» походить від полінезійського «tatau», а перша електрична машинка для тату
+           була запатентована в США у 1891 році.</p>
+        <p>Докладніше:
+            <a href="https://uk.wikipedia.org/wiki/%D0%A2%D0%B0%D1%82%D1%83%D1%8E%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F" target="_blank" rel="noopener">Татуювання — Вікіпедія</a>
+            ·
+            <a href="https://en.wikipedia.org/wiki/Tattoo" target="_blank" rel="noopener">Tattoo — Wikipedia (EN)</a>
+        </p>
+        <figure class="figure">
+            <img src="tattoo.svg" alt="Ілюстрація: татуювання троянда з кинджалом" width="320" height="320">
+            <figcaption>Ілюстрація-заглушка: тату-троянда (SVG).</figcaption>
+        </figure>
+    </section>
+
+    <section class="card">
+        <h2>Мої інтереси</h2>
+        <ul class="interests">
+            <li><strong>Фільми:</strong> «Джуманджі» — люблю всі частини. Також «Гаррі Поттер» (Гоґвортс) і «Форсаж».</li>
+            <li><strong>Бойовики з акторами «Джуманджі»:</strong> «Червоне сповіщення» (2021) і «Форсаж: Хоббс і Шоу» (2019) з Дуейном Джонсоном, «Джуманджі: Наступний рівень» (2019) з Кевіном Гартом і Джеком Блеком.</li>
+            <li><strong>Гоґвортс:</strong> серія про Гаррі Поттера — найулюбленіший світ для читання і перегляду.</li>
+            <li><strong>Чим займаюсь:</strong> спорт, програмування, робота і час удома.</li>
+        </ul>
+    </section>
+
+    <section class="card theme-card">
+        <h2>Кольорова тема</h2>
+        <p id="message" class="message">Натисніть кнопку, щоб змінити колір і текст.</p>
+        <button id="changeColorButton" type="button">Змінити колір</button>
+        <p class="theme-name">Поточна тема: <span id="themeName">—</span></p>
+    </section>
+
+    <footer class="site-footer">
+        <p>&copy; 2024 Євгеній Пугач · ПР-3-1</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

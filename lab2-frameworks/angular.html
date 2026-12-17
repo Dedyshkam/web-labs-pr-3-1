@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ЛР2 — Angular</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><h1>Angular</h1><p>Повноцінний фреймворк від Google для SPA</p></header>
+<nav class="menu"><a href="index.html">Головна ЛР2</a><a href="react.html" class="">React</a><a href="angular.html" class="active">Angular</a><a href="vue.html" class="">Vue</a><a href="report.pdf">Звіт</a><a href="../index.html">← Усі лабораторні</a></nav>
+<main>
+<section class="card">
+<h2>Головна</h2>
+<p>Angular — це фреймворк з компонентами, сервісами, ін'єкцією залежностей і TypeScript «з коробки». Стан зберігається в <code>signal</code>, похідні значення — у <code>computed</code>, а побічні ефекти — у <code>effect</code>.</p>
+<p>У демо-проєкті <code>angular-app/</code> сервіс <code>ContentService</code> тримає дані сторінок, а компоненти шапки, основного блоку і підвалу лише відображають їх.</p>
+</section>
+<section class="card">
+<h2>Переваги і недоліки</h2>
+<div class="cols">
+<div class="pros"><h3>Переваги</h3><ul>
+<li>Усе потрібне є в одній екосистемі: маршрутизація, форми, HTTP, тестування.</li>
+<li>Суворі правила структури: великі команди швидко розуміють один одного.</li>
+<li>TypeScript одразу знаходить помилки типів.</li>
+<li>CLI генерує компоненти і сервіси, тому проєкт легко масштабувати.</li></ul></div>
+<div class="cons"><h3>Недоліки</h3><ul>
+<li>Найвищий поріг входу серед трьох фреймворків.</li>
+<li>Багато шаблонного коду і конфігурації, навіть для простого сайту.</li>
+<li>Більший розмір збірки порівняно з Vue.</li>
+<li>Оновлення мажорних версій іноді вимагають змін у коді.</li></ul></div>
+</div></section>
+<section class="card">
+<h2>Мої враження</h2>
+<p>Angular сподобався тим, що структура проєкту зрозуміла з першого кроку: компоненти, сервіси і CLI працюють однаково в усьому проєкті. Для простої навігації файлів вийшло більше, ніж у React чи Vue, і це помітно. Сигнали спочатку здавались незвичними, але після кількох спроб стало зрозуміло, як <code>computed</code> і <code>effect</code> пов'язані з <code>signal</code>.</p>
+</section>
+<section class="card">
+<h2>Приклад коду</h2>
+<pre><code>readonly currentPageId = signal&lt;string&gt;('home');
+readonly currentPage = computed(() =&gt; PAGES[this.currentPageId()]);</code></pre>
+</section>
+<p><a class="btn" href="vue.html">Далі: Vue →</a> <a class="btn" href="react.html">← React</a></p>
+</main>
+<footer><p>Пугач Євгеній Сергійович · ПР-3-1 · Викладач: Віталій Віталійович Поляков</p><p>Контакти: <a href="mailto:zhenia.pugach2019@gmail.com">zhenia.pugach2019@gmail.com</a> · +380 97 637 38 11</p><p>&copy; 2024 ЛР2 · React, Angular, Vue</p></footer>
+</body></html>

@@ -1,0 +1,66 @@
+/* Стилі шапки, навігації, основного блоку і підвалу */
+.header {
+  background-color: #61dafb;
+  color: #222;
+  padding: 16px 20px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0 0 12px 0;
+  font-size: 1.6rem;
+}
+
+.header nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  background-color: #fff;
+  border: 2px solid #222;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.nav-btn:hover {
+  background-color: #e0f7ff;
+}
+
+.nav-btn.active {
+  background-color: #222;
+  color: #fff;
+}
+
+.main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  min-height: 200px;
+}
+
+.footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 12px;
+  margin-top: 40px;
+}
+
+.footer a {
+  color: #61dafb;
+}
+
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 1.2rem;
+  }
+
+  .nav-btn {
+    width: 100%;
+  }
+}

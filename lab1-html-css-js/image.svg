@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="#cfe8d0"/>
+  <circle cx="90" cy="80" r="30" fill="#FFC107"/>
+  <polygon points="40,170 130,90 200,150 240,120 280,170" fill="#4CAF50"/>
+  <text x="150" y="190" font-family="Arial" font-size="14" text-anchor="middle" fill="#333">placeholder 300x200</text>
+</svg>

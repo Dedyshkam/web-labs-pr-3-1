@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ЛР2 — React</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><h1>React</h1><p>Бібліотека для побудови інтерфейсів від Meta</p></header>
+<nav class="menu"><a href="index.html">Головна ЛР2</a><a href="react.html" class="active">React</a><a href="angular.html" class="">Angular</a><a href="vue.html" class="">Vue</a><a href="report.pdf">Звіт</a><a href="../index.html">← Усі лабораторні</a></nav>
+<main>
+<section class="card">
+<h2>Головна</h2>
+<p>React — бібліотека для побудови інтерфейсів з компонентів. Інтерфейс описується функціями, а стан (<code>useState</code>) визначає, що показано на екрані. Побічні дії (запити, таймери, зміна заголовка сторінки) виконуються в <code>useEffect</code>.</p>
+<p>У демо-проєкті <code>react-app/</code> такий підхід використано для навігації: поточна сторінка зберігається в стані, а заголовок вкладки оновлюється після кожної зміни.</p>
+</section>
+<section class="card">
+<h2>Переваги і недоліки</h2>
+<div class="cols">
+<div class="pros"><h3>Переваги</h3><ul>
+<li>Найбільша екосистема: бібліотек, прикладів і відповідей у спільнотах дуже багато.</li>
+<li>Гнучкість: сам вирішуєш, як організувати стан, маршрути і структуру папок.</li>
+<li>Компоненти і хуки легко перевикористовувати.</li>
+<li>Легко переходити з JavaScript: JSX — це розмітка всередині JS.</li></ul></div>
+<div class="cons"><h3>Недоліки</h3><ul>
+<li>React — лише бібліотека, тому маршрутизацію, стан і збірку треба вибирати окремо.</li>
+<li>Багато рішень залежать від досвіду розробника, тому проєкти можуть різнитися.</li>
+<li>JSX і правила хуків (наприклад, не викликати їх в умовах) спочатку незвичні.</li>
+<li>Швидко змінюються рекомендації, тому частина старих статей застаріває.</li></ul></div>
+</div></section>
+<section class="card">
+<h2>Мої враження</h2>
+<p>Мені сподобалось, що стан і ефекти видно прямо в компоненті: з <code>useState</code> і <code>useEffect</code> одразу зрозуміло, що відбувається на сторінці. Складніше було з масивом залежностей, довго не міг зрозуміти, чому ефект запускається знову. Навігацію в демо-проєкті я зробив швидко, а структуру папок і маршрутизацію довелося продумувати самому, бо React цього не пропонує.</p>
+</section>
+<section class="card">
+<h2>Приклад коду</h2>
+<pre><code>const [currentPage, setCurrentPage] = useState('home');
+
+useEffect(() =&gt; {
+  document.title = PAGES[currentPage].title;
+}, [currentPage]);</code></pre>
+</section>
+<p><a class="btn" href="angular.html">Далі: Angular →</a></p>
+</main>
+<footer><p>Пугач Євгеній Сергійович · ПР-3-1 · Викладач: Віталій Віталійович Поляков</p><p>Контакти: <a href="mailto:zhenia.pugach2019@gmail.com">zhenia.pugach2019@gmail.com</a> · +380 97 637 38 11</p><p>&copy; 2024 ЛР2 · React, Angular, Vue</p></footer>
+</body></html>

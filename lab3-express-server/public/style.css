@@ -1,0 +1,16 @@
+/* Стилі персонального сайту ЛР3 */
+:root { --accent: #7e57c2; --dark: #1f1f2e; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f5f4fb; color: #222; line-height: 1.6; }
+.top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; padding: 16px 24px; background: var(--dark); color: #fff; }
+.brand { color: #fff; font-weight: 700; text-decoration: none; font-size: 1.2rem; }
+.top nav a { color: #d1c4e9; margin-left: 14px; text-decoration: none; }
+.top nav a:hover { color: #fff; }
+main { max-width: 900px; margin: 0 auto; padding: 24px; }
+.hero { text-align: center; padding: 40px 20px; background: linear-gradient(135deg, var(--accent), #263238); color: #fff; border-radius: 12px; }
+.card { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); padding: 20px 24px; margin-bottom: 18px; }
+.btn { display: inline-block; background: var(--accent); color: #fff; padding: 10px 18px; border-radius: 6px; text-decoration: none; margin-top: 8px; }
+label { display: block; margin: 10px 0; }
+input, textarea { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #ccc; border-radius: 4px; font: inherit; }
+button { background: var(--accent); color: #fff; border: 0; padding: 10px 20px; border-radius: 6px; cursor: pointer; }
+footer { text-align: center; color: #666; padding: 20px; font-size: 14px; }
+@media (max-width: 600px) { .top nav a { margin: 0 10px 0 0; } }

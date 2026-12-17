@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР4. SQL та NoSQL</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; color: #222; line-height: 1.5; }
+        header { background: #2e7d32; color: #fff; padding: 20px; }
+        header a { color: #fff; }
+        main { max-width: 900px; margin: 0 auto; padding: 20px; }
+        .card { background: #fff; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.12); padding: 16px 20px; margin-bottom: 16px; }
+        code, pre { background: #eef2f5; border-radius: 4px; }
+        code { padding: 1px 5px; }
+        pre { padding: 10px; overflow-x: auto; }
+        a { color: #2e7d32; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="../index.html">← Усі лабораторні</a>
+        <h1>ЛР4. SQL та NoSQL</h1>
+        <p><a href="report.pdf">Звіт з результатами та порівнянням</a></p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Файли</h2>
+            <ul>
+                <li><code>sql/01_schema.sql</code> — таблиці users і orders, зовнішній ключ user_id</li>
+                <li><code>sql/02_crud.sql</code> — INSERT, SELECT з JOIN, UPDATE, DELETE</li>
+                <li><code>sql/03_bulk_data.sql</code> — 10 000 користувачів (генерується скриптом)</li>
+                <li><code>nosql/crud.js</code> — MongoDB: insertOne, find, updateOne, $pull</li>
+                <li><code>scripts/benchmark.js</code> — порівняння часу PostgreSQL і MongoDB</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Запуск</h2>
+            <p>Потрібні запущені PostgreSQL і MongoDB. За замовчуванням використовуються
+               <code>postgres://postgres:postgres@127.0.0.1:5432/lab4</code> і <code>mongodb://127.0.0.1:27017</code>.</p>
+<pre>cd lab4-sql-nosql
+npm install
+npm run generate     # створити дані
+npm run sql:init     # схема, дані, CRUD у PostgreSQL
+npm run nosql:crud   # CRUD у MongoDB
+npm run bench        # порівняння часу</pre>
+        </section>
+    </main>
+</body>
+</html>

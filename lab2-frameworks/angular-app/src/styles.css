@@ -1,0 +1,73 @@
+/* Глобальні стилі. Компоненти шапки, основного блоку і підвалу використовують ці класи. */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.header {
+  background-color: #dd0031;
+  color: #fff;
+  padding: 16px 20px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0 0 12px 0;
+  font-size: 1.6rem;
+}
+
+.header nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  background-color: #fff;
+  border: 2px solid #1b1b1b;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.nav-btn:hover {
+  background-color: #fde8ec;
+}
+
+.nav-btn.active {
+  background-color: #1b1b1b;
+  color: #fff;
+}
+
+.main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  min-height: 200px;
+}
+
+.footer {
+  background-color: #1b1b1b;
+  color: #fff;
+  text-align: center;
+  padding: 12px;
+  margin-top: 40px;
+}
+
+.footer a {
+  color: #ff8a9e;
+}
+
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 1.2rem;
+  }
+
+  .nav-btn {
+    width: 100%;
+  }
+}

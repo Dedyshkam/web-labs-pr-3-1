@@ -1,0 +1,161 @@
+/* ===== Кольори за замовчуванням (змінюються кнопкою через CSS-змінні) ===== */
+:root {
+    --bg: #f5f5f7;
+    --text: #2d2d3a;
+    --accent: #7e57c2;
+    --card: #ffffff;
+}
+
+/* ===== Базові стилі ===== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 0 0 70px 0; /* відступ знизу, щоб фіксований footer не перекривав вміст */
+    line-height: 1.6;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* ===== Шапка ===== */
+header,
+.site-header {
+    background: linear-gradient(135deg, var(--accent), #263238);
+    color: #fff;
+    padding: 28px 20px;
+    text-align: center;
+    transition: background 0.4s ease;
+}
+
+h1 {
+    margin: 0 0 6px 0;
+    font-size: 2rem;
+}
+
+.subtitle {
+    margin: 0 0 10px 0;
+    opacity: 0.9;
+}
+
+/* ===== Навігація у шапці ===== */
+.site-nav {
+    font-size: 14px;
+}
+
+.site-nav a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* ===== Картки-секції ===== */
+section,
+.card {
+    background: var(--card, #ffffff);
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin: 18px auto;
+    max-width: 860px;
+    padding: 18px 24px;
+}
+
+h2 {
+    color: var(--accent);
+    margin-top: 0;
+}
+
+ul {
+    list-style-type: square;
+}
+
+/* ===== Ілюстрація ===== */
+.figure {
+    margin: 12px 0 0 0;
+    text-align: center;
+}
+
+.figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.figure figcaption {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* ===== Тема і повідомлення ===== */
+.message {
+    font-size: 1.1rem;
+    min-height: 3em;
+}
+
+.theme-name {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+/* ===== Кнопка ===== */
+button {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 12px 22px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 999px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.15s ease, filter 0.2s ease;
+}
+
+button:hover {
+    filter: brightness(1.12);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* ===== Підвал ===== */
+footer,
+.site-footer {
+    background-color: #263238;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* ===== Посилання ===== */
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Адаптивність: мобільні пристрої ===== */
+@media (max-width: 600px) {
+    header,
+    .site-header {
+        padding: 18px 12px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    section,
+    .card {
+        padding: 14px;
+        margin: 12px;
+    }
+
+    button {
+        width: 100%;
+    }
+}

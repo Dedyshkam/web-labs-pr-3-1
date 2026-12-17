@@ -1,0 +1,16 @@
+{
+  "name": "lab4-sql-nosql",
+  "version": "1.0.0",
+  "description": "Лабораторна робота №4: PostgreSQL і MongoDB",
+  "private": true,
+  "scripts": {
+    "generate": "node scripts/generate-data.js",
+    "sql:init": "node scripts/run-sql.js sql/01_schema.sql sql/03_bulk_data.sql sql/02_crud.sql",
+    "nosql:crud": "node nosql/crud.js",
+    "bench": "node scripts/benchmark.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.0.0",
+    "pg": "^8.11.0"
+  }
+}
